@@ -1,0 +1,129 @@
+body {
+            background-color: #FAF3E0;
+        }
+        h1 {
+            width: 100%;
+            height: 100%;
+            background-image: url(../pink1.jpg);
+            text-align: center;
+            font-family: bleasing, sans-serif;
+            font-size: 40px;
+            color: #A3B18A;
+        }
+        p {
+            text-align: center;
+            font-family: alegreya-sans, sans-serif;
+            font-size: 25px;
+            color: #E6A6A6;
+        }
+        a {
+            text-align: center;
+            font-family: happy-school, sans-serif;
+            font-size: 20px;
+            color: #C97B63;
+        }
+        h2 {
+            list-style-position: inside;
+            text-align: center;
+            padding: 0%;
+            margin: 0 auto;
+            font-family: alegreya-sans, sans-serif;
+            font-size: 20px;
+            color: #C97B63;
+        }
+        li {
+            list-style-position: inside;
+            text-align: center;
+            padding: 0%;
+            margin: 0 auto;
+            font-family: alegreya-sans, sans-serif;
+            font-size: 20px;
+            color: #d3c1f8;
+        }
+        a:hover {
+            color: #A3B18A;
+            text-align: center;
+        }
+        .quote {
+            text-align: center;
+        }
+        cite, q {
+            display: block;
+            font-family: alegreya-sans, sans-serif;
+            font-size: 20px;
+            font-aliign: center;
+            color: #E6A6A6;
+        }
+/* Judul */
+#gallery h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* Deskripsi kecil */
+#gallery .muted {
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 12px;
+}
+
+.gallery img {
+  width: 220px;   /* lebih gede dari 150px */
+  height: auto;   /* tetap proporsional */
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.profile. {
+  width: 200px;         /* adjust size */
+  height: 200px;        /* make it square */
+  border-radius: 50%;   /* makes it a circle */
+  object-fit: cover;    /* prevents stretching */
+  display: block;       /* so margin auto works */
+  margin: 0 auto 15px;  /* center horizontally */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* optional shadow */
+}
+
+/* Muted text */
+.muted {
+  color: #555;
+  font-size: 14px;
+}
+.contact {
+  background: #f1f9ee;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(200,100,140,0.08);
+  margin-top: 28px;
+  text-align: center;
+}
+.contact h2 {
+  color: #b86b63;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+.contact ul {
+  list-style: none;
+  padding: 0;
+}
+.contact li {
+  margin: 6px 0;
+}
+.contact a {
+  text-decoration: none;
+  color: #a36bb8;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+.contact a:hover {
+  color: #ff7fb2;
+  text-shadow: 0 0 6px rgba(255,130,180,0.4);
+}
+
